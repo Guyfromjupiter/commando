@@ -1,0 +1,6 @@
+@commando_HostAddress = http://localhost:5017
+
+GET {{commando_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
